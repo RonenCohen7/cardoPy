@@ -1,0 +1,5 @@
+dnspython==2.9.2
+Faker==40.69.0
+mysql-connector-python==26.10.0
+pymongo==4.20.2
+python-dotenv==1.2.4
